@@ -4,6 +4,7 @@
   * Create a new scan table to persist spectrum retention time.
   * Alter the spectrum table to add two variables for the mass-to-charge ratio and the charge value
   * Populate these fields and the new scan table with all existing data.
+
 [conversion_72_75.cdf](https://github.com/compomics/ms-lims/blob/master/rdbms/conversion/7.2_to_7.5/conversion_72_75.cdf)
 
 ----
@@ -14,6 +15,7 @@
   * Create a table spectrum_file table for BLOB dumps of the actual MS/MS spectra.
   * Move all BLOB entries from spectrumfile to spectrum.
   * Rename spectrumfile into spectrum.
+
 [conversion_71_72.cdf](https://github.com/compomics/ms-lims/blob/master/rdbms/conversion/7.1_to_7.2/conversion_71_72.cdf)
 
 ----
@@ -22,4 +24,5 @@
   * Addition of two new columns: highest_peak_in_spectrum and total_spectrum_intensity
   * Automatic population of these two columns
   * Set both highest_peak_in_spectrum and total_spectrum_intensity to 'not null' status with a default of '0.0'.
+
 [conversion_70_71.cdf](https://github.com/compomics/ms-lims/blob/master/rdbms/conversion/7.0_to_7.1/conversion_70_71.cdf)
